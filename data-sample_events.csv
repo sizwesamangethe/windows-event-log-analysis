@@ -1,1 +1,18 @@
 
+TimeCreated,EventID,Computer,TargetUserName,IpAddress,LogonType,Status,Description
+2026-12-30 08:00:12,4624,WORKSTATION-01,j.smith,192.0.2.10,2,Success,Successful interactive logon
+2026-12-30 08:05:20,4625,WORKSTATION-01,admin,198.51.100.23,3,Failure,Failed network logon
+2026-12-30 08:05:35,4625,WORKSTATION-01,admin,198.51.100.23,3,Failure,Failed network logon
+2026-12-30 08:05:49,4625,WORKSTATION-01,admin,198.51.100.23,3,Failure,Failed network logon
+2026-12-30 08:06:02,4625,WORKSTATION-01,admin,198.51.100.23,3,Failure,Failed network logon
+2026-12-30 08:06:18,4625,WORKSTATION-01,admin,198.51.100.23,3,Failure,Failed network logon
+2026-12-30 08:10:00,4624,WORKSTATION-01,j.smith,192.0.2.10,2,Success,Successful interactive logon
+2026-12-30 08:12:14,4740,SERVER-01,admin,-,-,Lockout,Account locked out
+2026-12-30 08:15:33,4624,SERVER-01,a.patel,192.0.2.15,10,Success,Successful remote interactive logon
+2026-12-30 08:20:41,4672,SERVER-01,admin,-,-,SpecialPrivileges,Special privileges assigned
+2026-12-30 08:25:10,4625,SERVER-01,backup.service,198.51.100.44,3,Failure,Failed network logon
+2026-12-30 08:25:25,4625,SERVER-01,backup.service,198.51.100.44,3,Failure,Failed network logon
+2026-12-30 08:25:40,4625,SERVER-01,backup.service,198.51.100.44,3,Failure,Failed network logon
+2026-12-30 08:30:00,4634,WORKSTATION-01,j.smith,-,-,Logoff,User session ended
+2026-12-30 08:35:22,4624,SERVER-01,admin,198.51.100.23,3,Success,Successful network logon
+
