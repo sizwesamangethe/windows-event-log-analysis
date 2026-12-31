@@ -1,1 +1,21 @@
 
+# Investigation Evidence
+
+This folder contains screenshots from my
+Windows Event Log investigation.
+
+## Evidence to Collect
+
+1. Windows Event Viewer Security Logs.
+2. Filtered Event ID 4624.
+3. Failed login Event ID 4625.
+4. Successful login Event ID 4624.
+5. Logoff Event ID 4634.
+6. PowerShell authentication investigation.
+
+All screenshots should come from my own
+practical lab environment.
+
+Sensitive information must be obscured
+before publishing.
+
